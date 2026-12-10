@@ -1,0 +1,51 @@
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/* NAVIGATION BAR */
+
+.navbar {
+    padding: 12px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.navbar-brand {
+    font-size: 32px;
+    color: #000000;
+}
+
+.nav-link {
+    color: #333333;
+    font-size: 14px;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #0071e3;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        padding: 15px 0;
+    }
+
+    .nav-link {
+        margin: 5px 0;
+    }
+
+}
